@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nathan White | Computer Science Student</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .card {
+    max-width: 700px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 50px 45px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+  }
+  .avatar {
+    width: 110px; height: 110px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 42px; font-weight: bold; color: white;
+  }
+  h1 { font-size: 38px; margin-bottom: 8px; }
+  .subtitle { color: #f97316; font-size: 18px; margin-bottom: 25px; }
+  p { line-height: 1.7; color: #cbd5e1; margin-bottom: 30px; }
+  h2 { font-size: 20px; margin-bottom: 15px; text-align: left; }
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 35px; }
+  .skill {
+    background: rgba(249, 115, 22, 0.15);
+    border: 1px solid rgba(249, 115, 22, 0.4);
+    color: #fdba74;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+  }
+  .projects { text-align: left; margin-bottom: 35px; }
+  .project {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+  }
+  .project h3 { font-size: 16px; margin-bottom: 5px; }
+  .project p { margin: 0; font-size: 14px; }
+  .footer { color: #64748b; font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">NW</div>
+    <h1>Nathan White</h1>
+    <div class="subtitle">Computer Science Student at Morgan State University</div>
+    <p>
+      I am a first year computer science student at Morgan State University in Baltimore, Maryland.
+      I am interested in software development, artificial intelligence, and building tools that
+      solve real problems. Outside of class, I record music and explore how technology and
+      creativity work together.
+    </p>
+
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">Python</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">Git and GitHub</span>
+      <span class="skill">Problem Solving</span>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Music Playlist Program</h3>
+        <p>A Python program built for COSC111 that manages a music playlist using lists and dictionaries.</p>
+      </div>
+      <div class="project">
+        <h3>PyGame Final Project</h3>
+        <p>A game built with Python and the PyGame library as the COSC111 final project.</p>
+      </div>
+      <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>This website, built with HTML and CSS and hosted on GitHub Pages.</p>
+      </div>
+    </div>
+
+    <div class="footer">Morgan State University | Baltimore, MD | Class of 2030</div>
+  </div>
+</body>
+</html>
